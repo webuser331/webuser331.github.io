@@ -2,9 +2,10 @@ name: Build Repo
 
 on:
   push:
+    branches: [ "main" ]
     paths:
-      - 'debs/**'
-      - 'Release'
+      - "debs/**"
+  workflow_dispatch:
 
 permissions:
   contents: write
