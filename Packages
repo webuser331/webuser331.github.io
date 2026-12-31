@@ -50,6 +50,22 @@ Description: iPhone X gestures brought to older iPhones compatible with iOS 15
 Author: Ethan Whited
 Name: GesturesXV
 
+Package: com.ngkhoi.26home
+Version: 1.1.7
+Architecture: iphoneos-arm64
+Maintainer: ngkhoi
+Installed-Size: 28628
+Depends: mobilesubstrate
+Filename: ./debs/com.ngkhoi.26home_1.1.7_iphoneos-arm64.deb
+Size: 19919896
+MD5sum: a7e9b0256d0cf33e8954fa530f5b4276
+SHA1: 95a450691057c9963a5763e3bc30a43a1da79613
+SHA256: 53f8d3465f95107ccd48d6f46d59c7f8698ac5e591592020b9a024516a601294
+Section: Tweaks
+Description: iOS 26 Homescreen customization.
+Author: ngkhoi
+Name: 26Home
+
 Package: com.yan.anitime
 Version: 1.0.3
 Architecture: iphoneos-arm64
@@ -66,4 +82,23 @@ Description: Animated anime characters as your clock digits.
 Author: yan
 Icon: https://yandevelop.github.io/assets/icons/anitime/icon.png
 Name: AniTime
+
+Package: dylv.liquidass
+Version: 0.1.1-2b
+Architecture: iphoneos-arm64
+Maintainer: dylv
+Installed-Size: 8576
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Conflicts: dylv.blurless
+Replaces: dylv.blurless
+Filename: ./debs/dylv.liquidass_0.1.1-2b_iphoneos-arm64.deb
+Size: 3713260
+MD5sum: 5dcd9afb6659b473ba95b4699c8d8e1f
+SHA1: 437d428c3a3297d01e12126fa8b72b86b4b07d4a
+SHA256: 1f8f78b287616fc7548431f46768516aba638ab5304523d4ad9ff9f8fbdb85c5
+Section: Tweaks
+Description: next level diarrhea
+Author: dylv
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+Name: Liquid (Gl)ass
 
